@@ -1,0 +1,6 @@
+{
+  "name": "Influencer CTA Generator",
+  "description": "Automatically extract YouTube video info and generate customized marketing CTAs for Wondershare products using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
